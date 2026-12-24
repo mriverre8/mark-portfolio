@@ -47,6 +47,10 @@
         {
             "name": "Jest",
             "icon": "/jest.svg"
+        },
+        {
+            "name": "Claude",
+            "icon": "/claude.svg"
         }
     ]
 }

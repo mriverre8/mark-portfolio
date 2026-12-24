@@ -94,7 +94,8 @@
                 "Prisma",
                 "PostgreSQL",
                 "Zustand",
-                "Vitest"
+                "Vitest",
+                "Claude"
             ],
             "deploy": "https://krafitt.vercel.app/",
             "github": "https://github.com/mriverre8/krafitt",
@@ -102,6 +103,29 @@
                 "es": "Tracker de progreso en el gimnasio: crea rutinas de varias semanas, entrena el día que toca y registra cada serie al momento.",
                 "en": "Gym progress tracker: build multi-week routines, train the day the routine puts in front of you, and log every set as you do it.",
                 "ca": "Tracker de progrés al gimnàs: crea rutines de diverses setmanes, entrena el dia que toca i registra cada sèrie al moment."
+            }
+        },
+        {
+            "pinned": false,
+            "featured": true,
+            "name": "Back to Nostalgia",
+            "stack": [
+                "Vite",
+                "React",
+                "Typescript",
+                "Tailwind CSS",
+                "Supabase",
+                "Vitest",
+                "Playwright",
+                "Claude",
+                "OpenSpec"
+            ],
+            "deploy": "https://backtonostalgia.vercel.app/",
+            "github": "https://github.com/TNostalgia-Dev/backtonostalgia",
+            "description": {
+                "es": "Juego web diario de respuestas raras: tres preguntas, un minuto en cada una, y cuanto más rara sea tu respuesta, más atrás viajas en el tiempo.",
+                "en": "Daily web game of rare answers: three questions, one minute each, and the rarer your answer, the further back in time you travel.",
+                "ca": "Joc web diari de respostes rares: tres preguntes, un minut a cadascuna, i com més rara sigui la teva resposta, més enrere viatges en el temps."
             }
         }
     ]
